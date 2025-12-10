@@ -1,0 +1,37 @@
+@use "variables.module" as *;
+
+:root {
+	--background: $primary-color;
+	--foreground: $secondary-color;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	font-weight: normal;
+}
+
+html {
+	scroll-behavior: smooth;
+	
+}
+
+body {
+	background: $primary-color;
+	color: $secondary-color;
+}
+
+/********** DARK THEME **********/
+@media (prefers-color-scheme: dark) {
+	:root {
+		--background: $secondary-color;
+		--foreground: $primary-color;
+	}
+
+	body {
+		background: $primary-color;
+		color: $secondary-color;
+	}
+}

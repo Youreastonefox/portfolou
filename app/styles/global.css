@@ -1,0 +1,9 @@
+/* TAILWIND IMPORTS  */
+@use "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+	@apply transition-colors duration-300;
+}

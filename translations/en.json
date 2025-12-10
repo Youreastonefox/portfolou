@@ -1,0 +1,40 @@
+{
+	"home": {
+		"darkmode": "Switch theme",
+		"translation": "Change language"
+	},
+
+	"about": {
+		"title": "Welcome!",
+		"presentation": "After a year of travelling, exploring art, and diving into new experiences, I'm now back in the tech world with renewed energy. My journey through different countries and cultures strengthened my curiosity, adaptability, and desire to build digital experiences that feel meaningful and human.After a year of travelling, exploring art, and diving into new experiences, I’m now back in the tech world with renewed energy. My journey through different countries and cultures strengthened my curiosity, adaptability, and desire to build digital experiences that feel meaningful and human."
+	},
+
+	"education": {
+		"highscool": "Lycée Théodore De Banville",
+		"highscool-degree": "Scientific Baccalaureate, specialization in Computer Science and Digital Sciences",
+		"iut": "IUT Informatique Lyon 1",
+		"iut-degree": "DUT in Computer Science",
+		"cpe": "CPE Lyon",
+		"cpe-degree": "Engineering Degree in Computer Science and Communication Networks, apprenticeship program",
+		"lafontaine": "La Fontaine Design School",
+		"lafontaine-degree": "Distance learning program in Art History"
+	},
+
+	"works": {
+		"title": "My professional experiences:",
+		"gonexa": "Apprenticeship at Gonexa, Lyon, France. Designed and developed Salesforce-connected applications using Vue.js. Built and maintained various .NET Core APIs and LWC components. Applied and enforced front-end coding standards across projects. Worked on end-to-end feature development in a cross-functional team.",
+		"uis-name": "Industrial University of Santander",
+		"uis": "Internship at the Industrial University of Santander, Bucaramanga, Colombia. Collaborated with an international team, using English for technical communication. Designed a Support Ticket System to replace osTicket. Developed the front-end architecture with Angular 18 and Material UI.",
+		"axopen": "Voluntary internship at Axopen, Lyon, France. Participated in Android and Web application development. Performed user testing and assisted with debugging."
+	},
+
+	"projects": {
+		"flamy": "Flamy Project",
+		"nink-app": "Nink'App Project",
+		"pokemon-geo": "Pokemon Geo Project",
+		"onela": "Onela Project",
+		"gonexa-style": "Gonexa Style Project",
+		"l-assistant": "Gonexa Assistant Project",
+		"l-app": "Gonexa App Project"
+	}
+}

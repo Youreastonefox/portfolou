@@ -1,0 +1,40 @@
+{
+	"home": {
+		"darkmode": "Changer le thème",
+		"translation": "Changer la langue"
+	},
+
+	"about": {
+		"title": "Bienvenue !",
+		"presentation": "Après une année passée à voyager, à explorer l’art et à plonger dans de nouvelles expériences, je suis désormais de retour dans le monde de la tech avec une énergie renouvelée. Mon parcours à travers différents pays et cultures a renforcé ma curiosité, mon adaptabilité et mon envie de créer des expériences numériques qui soient à la fois humaines et porteuses de sens."
+	},
+
+	"education": {
+		"highscool": "Lycée Théodore De Banville",
+		"highscool-degree": "Baccalauréat scientifique, spécialité Informatique et Sciences du Numérique",
+		"iut": "IUT informatique Lyon 1",
+		"iut-degree": "DUT informatique",
+		"cpe": "CPE Lyon",
+		"cpe-degree": "Diplôme d'ingénieur en Informatique et Réseaux de Communication, formation en apprentissage",
+		"lafontaine": "École de Design La Fontaine",
+		"lafontaine-degree": "Formation à distance en Histoire de l'Art"
+	},
+
+	"works": {
+		"title": "Mes expériences professionnelles :",
+		"gonexa": "Apprentissage chez Gonexa, Lyon, France. Conception et développement d'applications connectées à Salesforce avec Vue.js. Création et maintenance de diverses API .NET Core et composants LWC. Mise en place et application de standards de développement front-end. Travail sur des fonctionnalités de bout en bout au sein d’une équipe pluridisciplinaire.",
+		"uis-name": "Université Industrielle de Santander",
+		"uis": "Stage à l'Université Industrielle de Santander, Bucaramanga, Colombie. Collaboration avec une équipe internationale, communication technique en anglais. Conception d’un système de tickets de support destiné à remplacer osTicket. Développement de l’architecture front-end avec Angular 18 et Material UI.",
+		"axopen": "Stage volontaire chez Axopen, Lyon, France. Participation au développement d'applications Android et Web. Réalisation de tests utilisateurs et assistance au débogage."
+	},
+
+	"projects": {
+		"flamy": "Projet Flamy",
+		"nink-app": "Projet Nink'App",
+		"pokemon-geo": "Projet Pokémon Geo",
+		"onela": "Projet Onela",
+		"gonexa-style": "Projet Gonexa Style",
+		"l-assistant": "Projet L'Assistant Gonexa",
+		"l-app": "Projet L'App Gonexa"
+	}
+}
